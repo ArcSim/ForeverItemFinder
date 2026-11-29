@@ -1,5 +1,11 @@
 # Forever Item Finder changelog
 
+## 1.3.16
+
+### Bug Fixes
+- **Chat**: fixed possible chat bugs.
+- **Search**: items other players found now always show up when you search their name, and searching is smoother.
+
 ## 1.3.15
 
 ### Bug Fixes

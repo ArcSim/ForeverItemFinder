@@ -797,9 +797,16 @@ local function ToEndSoon()
     end)
 end
 
--- nothing of the channel ever reaches a chat window, whatever someone types into it
-local function Filter(_, _, _, _, _, _, _, _, _, _, channelName)
-    if type(channelName) == "string" and not ns.Secret(channelName) and channelName:find(CHANNEL, 1, true) then
+-- nothing of the channel ever reaches a chat window, whatever someone types into it. A sharing line is also dropped by
+-- its text in any channel: a chat add-on that renames channels, or a channel left under another name, still hides it
+local LINE_TAG = P.PREFIX .. " "
+local function Ours(name)
+    return type(name) == "string" and not ns.Secret(name) and name:find(CHANNEL, 1, true) ~= nil
+end
+-- channelString: "5. ForeverItemFinder" (a channel numbered 0 can come with an empty channelName)
+local function Filter(_, event, text, _, _, channelString, _, _, _, _, channelName)
+    if Ours(channelName) or Ours(channelString) then return true end
+    if event == "CHAT_MSG_CHANNEL" and type(text) == "string" and not ns.Secret(text) and text:sub(1, #LINE_TAG) == LINE_TAG then
         return true
     end
 end
@@ -1362,9 +1369,9 @@ local function Accept(info, _, done)
     -- the numbers that matter come from the game, never the message: wait for the item, then take them
     ns.Detect.WhenLoaded(info.id, function(ok)
         if not ok then return done(false) end
-        local _, _, q, ilvl, req, _, _, _, _, _, _, cls, sub = C_Item.GetItemInfo(info.id)
+        local name, _, q, ilvl, req, _, _, _, _, _, _, cls, sub = C_Item.GetItemInfo(info.id)
         if q then
-            info.q, info.ilvl, info.req = q, ilvl, req
+            info.name, info.q, info.ilvl, info.req = name, q, ilvl, req
             info.cls, info.sub = cls or info.cls, sub or info.sub
             info.inv = (C_Item.GetItemInventoryTypeByID and C_Item.GetItemInventoryTypeByID(info.id)) or info.inv
         end
