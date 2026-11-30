@@ -337,23 +337,10 @@ end
 
 -- where this copy stands: the channel, who holds it, what went out and came in, what still waits
 function Dev.StatusLines()
-    local engine = ns.Sync.Engine and ns.Sync.Engine()
     local channel = InUse()
     local count, owner = Members(channel)
     local own = channel and IsChannelOwner and IsChannelOwner(channel)
     local mine = own ~= nil and not ns.Secret(own) and own == true
-    local waiting = 0
-    for _, e in pairs(ns.db and ns.db.finds or {}) do
-        if e.uh then waiting = waiting + 1 end
-    end
-    local catch = "not asked yet"
-    if engine and engine.caughtUp then
-        catch = "caught up"
-    elseif engine and engine.round and engine.round.best then
-        catch = "being sent finds by " .. engine.round.best
-    elseif engine and engine.helloSent then
-        catch = "asked, no answer yet"
-    end
     local s = Dev.stats
     local L = ns.Sync.lines
     local chat = L.off and "stopped (the game refused one)" or
@@ -368,8 +355,6 @@ function Dev.StatusLines()
         "This session: " .. s.sent .. " finds sent, " .. s.taken .. " taken from others, " .. s.refused .. " refused",
         "Chat lines: " .. chat,
         PingLine(),
-        "Your finds still to send: " .. waiting .. " (they go out while another copy is online)",
-        "Catch-up: " .. catch,
         "Pop-ups waiting their turn: " .. #(ns.db and ns.db.later or {}),
     }
 end

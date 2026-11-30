@@ -1,5 +1,11 @@
 # Forever Item Finder changelog
 
+## 1.3.17
+
+### Improvements
+- **Sharing**: simpler and quieter. The finder now only shares new finds as they happen. Finds you missed while offline come with each update.
+- **Item data**: 13 more items found, among them Red Whelp Gloves and Potion of Demonslaying, and new drop places from players for 189 items.
+
 ## 1.3.16
 
 ### Bug Fixes
