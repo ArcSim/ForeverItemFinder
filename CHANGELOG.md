@@ -1,5 +1,10 @@
 # Forever Item Finder changelog
 
+## 1.3.18
+
+### Improvements
+- **Item data**: updated for Forever's new patch: food, drink, potions and bandages show Forever's buffs (Minor Healing Potion and Refreshing Spring Water among them), 40 more items found, and new drop places from players for 363 items.
+
 ## 1.3.17
 
 ### Improvements
