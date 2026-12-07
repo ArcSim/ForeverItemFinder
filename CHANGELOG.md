@@ -1,5 +1,10 @@
 # Forever Item Finder changelog
 
+## 1.3.19
+
+### Improvements
+- **Item data**: 8 more items found, among them Insurgent's Manifesto and Fragment of the Firelands, and new drop places from players for 176 items.
+
 ## 1.3.18
 
 ### Improvements
