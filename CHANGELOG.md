@@ -1,5 +1,15 @@
 # Forever Item Finder changelog
 
+## 1.3.20
+
+### Improvements
+- **Raids**: items from a group roll right after a boss kill now say which boss dropped them.
+- **Item data**: updated for Forever's new patch: Craftsman's Writs show their new required levels, 31 more old items show what Forever changed (Healthstones and Breastplate of Bloodthirst among them), 11 more items found, and new drop places from players for 94 items.
+
+### Bug Fixes
+- **Dungeon finds**: items found in The Shaper's Terrace, Krol'dok Stronghold and Dalaran now keep their dungeon.
+- **Chinese, Korean and Russian text**: long names, places and pop-up lines no longer end in a broken character.
+
 ## 1.3.19
 
 ### Improvements
