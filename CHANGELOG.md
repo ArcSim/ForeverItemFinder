@@ -1,5 +1,14 @@
 # Forever Item Finder changelog
 
+## 1.3.21
+
+### Improvements
+- **Item data**: the new raids' loot from Hyjal Summit and the Barrow Deeps with the boss that drops each piece, Onyxia's Lair's new and updated items, 291 more items found and new drop places for 653 items.
+
+### Bug Fixes
+- **Bows**: new bows show their real stats, and old bows Forever left unchanged no longer show as changed.
+- **Sharing**: logging in during a fight no longer stops sharing for the session.
+
 ## 1.3.20
 
 ### Improvements
