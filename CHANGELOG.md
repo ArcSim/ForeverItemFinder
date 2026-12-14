@@ -1,5 +1,11 @@
 # Forever Item Finder changelog
 
+## 1.3.22
+
+### Improvements
+- **Item data**: 63 new items from Forever's latest update, among them the legendary staff Taldramir and six legendary recipes, the name and stats of Bracers of the Unmade King, and new drop places for 60 items.
+- **Recipes and effects**: 184 recipes show their current materials, and potions, drinks and trinkets their current effects.
+
 ## 1.3.21
 
 ### Improvements
