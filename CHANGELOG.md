@@ -1,5 +1,18 @@
 # Forever Item Finder changelog
 
+## 1.3.23
+
+### Improvements
+- **New items**: 61 more epics with their stats, the Big Bauble Bag, Scarlet Judge's Mace and a new mount.
+- **Drop places**: new places for 223 items, and 25 of the new epics show they drop in The Barrow Deeps.
+- **Raid and PvP gear**: 651 epics and the legendary staff Taldramir show their new stats from Forever's gear upgrades.
+- **Food and drink**: 16 more foods, drinks and potions are marked as changed from Classic.
+
+### Bug Fixes
+- **Robes**: 113 robes show their armor.
+- **Caster weapons**: 242 staves, daggers, maces and other caster weapons show their real damage and spell power.
+- **Elixirs and recipes**: elixirs show how long they really last, and 17 recipes their current materials.
+
 ## 1.3.22
 
 ### Improvements
