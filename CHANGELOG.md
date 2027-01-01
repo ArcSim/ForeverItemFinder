@@ -1,5 +1,11 @@
 # Forever Item Finder changelog
 
+## 1.3.24
+
+### Improvements
+- **Raid drops**: 104 raid items now show which boss drops them, including Umbrinoth, Darlissa, Sonya Darkhallow and the Council of Thorns.
+- **Drop places**: new places for 59 more items, from what players found.
+
 ## 1.3.23
 
 ### Improvements
